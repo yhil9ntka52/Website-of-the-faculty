@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# Django stuff:
+*.log
+*.pot
+*.pyc
+db.sqlite3
+media/
+staticfiles/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PyCharm
+.idea/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Cache files
+*.pyc
+*.pyo
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Unit test / coverage reports
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# mypy
+.mypy_cache/
+
+# pyre type checker
+.pyre/
+
+# Celery stuff
+celerybeat-schedule.*
+
+# Django migrations
+**/migrations/*.pyc
+**/migrations/__pycache__/
+
+# Environment variables file
+.env
