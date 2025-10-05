@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ program.name }}{% endblock %}
+
+{% block content %}
+  <h1>{{ program.name }}</h1>
+  <p>{{ program.description }}</p>
+  <h3>Дисципліни:</h3>
+  <p>{{ program.subjects }}</p>
+  <p>Координатор: {{ program.coordinator_name }}, Контакт: {{ program.coordinator_contact }}</p>
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block title %}Спеціальності{% endblock %}
+{% block content %}
+<h1>Список спеціальностей</h1>
+<div>
+  {% for program in programs %}
+    <div class="card">
+      <h2><a href="{% url 'program_detail' program.id %}">{{ program.name }}</a> ({{ program.code }})</h2>
+      <p>{{ program.description|truncatewords:50 }}</p>
+      <p>Координатор: {{ program.coordinator_name }}, Контакт: {{ program.coordinator_contact }}</p>
+    </div>
+  {% empty %}
+    <p>Немає спеціальностей</p>
+  {% endfor %}
+</div>
+{% endblock %}

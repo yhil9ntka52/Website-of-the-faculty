@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>{% block title %}Факультет Інформатики{% endblock %}</title>
+  {% load static %}
+  <link rel="stylesheet" href="{% static 'main/style.css' %}" />
+  <style>
+    :root {
+      --template-special-color: #001B4C;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0 20px;
+      color: #333;
+    }
+    header {
+      background-color: var(--template-special-color);
+      color: white;
+      padding: 15px 20px;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+    nav a {
+      color: white;
+      margin-right: 15px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    h1 {
+      color: var(--template-special-color);
+      margin-top: 20px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding: 10px;
+      border-top: 1px solid #ddd;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="{% url 'main_page' %}">Головна</a> |
+      <a href="{% url 'departments_list' %}">Кафедри</a> |
+      <a href="{% url 'programs_list' %}">Спеціальності</a>
+    </nav>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer>
+    © 2025 Факультет Інформатики
+  </footer>
+</body>
+</html>

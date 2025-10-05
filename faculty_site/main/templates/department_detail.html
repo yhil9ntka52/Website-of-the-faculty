@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ department.name }}{% endblock %}
+
+{% block content %}
+  <h1>{{ department.name }}</h1>
+  <p>Завідувач: {{ department.head }}</p>
+
+  <h3>Викладачі:</h3>
+  <ul>
+    {% for teacher in teachers %}
+      <li>{{ teacher.name }} — {{ teacher.position }}, {{ teacher.degree }}</li>
+    {% empty %}
+      <li>Немає викладачів</li>
+    {% endfor %}
+  </ul>
+
+  <h3>Спеціальності кафедри:</h3>
+  <ul>
+    {% for program in programs %}
+      <li>{{ program.name }}</li>
+    {% empty %}
+      <li>Немає спеціальностей</li>
+    {% endfor %}
+  </ul>
+{% endblock %}
